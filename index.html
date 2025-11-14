@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-br"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Acesse sua conta - SaaS Insurance Brokerage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#003366",
+            "accent": "#00A398",
+            "background-light": "#F4F7FC",
+            "background-dark": "#0f1923",
+            "text-light": "#333333",
+            "text-dark": "#f5f7f8",
+          },
+          fontFamily: {
+            "display": ["Manrope", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    .form-input {
+      border: 1px solid #cddbea;
+      transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    }
+    .form-input:focus,
+    .form-input:focus-within {
+      border-color: #00A398;
+      box-shadow: 0 0 0 2px rgba(0, 163, 152, 0.2);
+      outline: none;
+    }
+    input[type="checkbox"]:checked {
+      background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e");
+    }
+  </style>
+</head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="flex h-full min-h-screen grow flex-col">
+<div class="flex flex-1">
+<div class="flex w-full flex-col lg:flex-row">
+<!-- Left Pane - Brand Visual -->
+<div class="relative hidden w-full flex-col items-center justify-center bg-primary p-10 lg:flex lg:w-2/5">
+<div class="absolute inset-0 bg-primary opacity-90"></div>
+<div class="relative z-10 flex flex-col items-center text-center text-white">
+<svg class="h-24 w-24 mb-6 text-white" data-alt="Abstract shield and checkmark logo" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2L3.17 5.17C2.42 5.59 2 6.47 2 7.4V12c0 4.8 3.55 9.21 8.43 10.74.37.11.77.11 1.14 0C16.45 21.21 20 16.8 20 12V7.4c0-.93-.42-1.81-1.17-2.23L12 2zm-1.03 15.43l-4.24-4.24 1.41-1.41 2.83 2.83 5.66-5.66 1.41 1.41-7.07 7.07z"></path>
+</svg>
+<h2 class="text-3xl font-bold tracking-tight">Sua corretora, mais inteligente.</h2>
+<p class="mt-2 max-w-sm text-lg text-slate-200">Plataforma completa para gestão e multícálculo de seguros.</p>
+</div>
+</div>
+<!-- Right Pane - Login Form -->
+<div class="flex w-full flex-1 items-center justify-center bg-background-light dark:bg-background-dark p-6 sm:p-8 lg:p-12">
+<div class="flex w-full max-w-md flex-col gap-8">
+<!-- Heading -->
+<div class="flex flex-col gap-2 text-left">
+<h1 class="text-3xl font-black leading-tight tracking-[-0.033em] text-primary dark:text-text-dark">Acesse sua conta</h1>
+<p class="text-base font-normal leading-normal text-slate-500 dark:text-slate-400">Bem-vindo de volta! Por favor, insira seus dados.</p>
+</div>
+<!-- Form -->
+<div class="flex flex-col gap-6">
+<!-- Email Field -->
+<label class="flex flex-col w-full flex-1">
+<p class="pb-2 text-base font-medium leading-normal text-text-light dark:text-text-dark">Email</p>
+<input class="form-input flex h-14 w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border bg-slate-50 p-[15px] text-base font-normal leading-normal text-text-light placeholder:text-slate-400 focus:outline-0 focus:ring-0 dark:bg-background-dark dark:text-text-dark dark:border-slate-700" placeholder="seuemail@exemplo.com" type="email" value=""/>
+</label>
+<!-- Password Field -->
+<label class="flex flex-col w-full flex-1">
+<div class="flex items-baseline justify-between">
+<p class="pb-2 text-base font-medium leading-normal text-text-light dark:text-text-dark">Senha</p>
+<a class="text-sm font-medium text-accent hover:underline" href="#">Esqueceu sua senha?</a>
+</div>
+<div class="flex w-full flex-1 items-stretch rounded-lg focus-within:border-accent focus-within:ring-2 focus-within:ring-accent/20 form-input p-0">
+<input class="h-14 w-full min-w-0 flex-1 resize-none overflow-hidden border-0 bg-transparent p-[15px] text-base font-normal leading-normal text-text-light placeholder:text-slate-400 focus:outline-0 focus:ring-0 dark:text-text-dark" placeholder="Digite sua senha" type="password" value=""/>
+<button aria-label="Toggle password visibility" class="flex items-center justify-center pr-[15px] text-slate-400">
+<span class="material-symbols-outlined text-2xl">visibility</span>
+</button>
+</div>
+</label>
+<!-- Remember Me Checkbox -->
+<label class="flex flex-row items-center gap-x-3 py-1">
+<input class="h-5 w-5 rounded-md border-2 border-[#cddbea] bg-transparent text-accent checked:border-accent checked:bg-accent focus:ring-accent/50 focus:ring-offset-0 focus:outline-none dark:border-slate-700" type="checkbox"/>
+<p class="text-base font-normal leading-normal text-text-light dark:text-text-dark">Lembrar de mim</p>
+</label>
+<!-- Login Button -->
+<button class="flex h-14 min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-5 text-base font-bold leading-normal tracking-[0.015em] text-slate-50 shadow-sm transition-colors hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:ring-offset-2 dark:focus:ring-offset-background-dark">
+<span class="truncate">Entrar</span>
+</button>
+</div>
+<!-- Sign Up Link -->
+<div class="text-center">
+<p class="text-base text-slate-500 dark:text-slate-400">
+                  Não tem uma conta? <a class="font-semibold text-accent hover:underline" href="#">Cadastre-se</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const passwordInput = document.querySelector('input[type="password"]');
+        const togglePasswordButton = document.querySelector('button[aria-label="Toggle password visibility"]');
+        const togglePasswordIcon = togglePasswordButton.querySelector('span');
+
+        togglePasswordButton.addEventListener('click', function () {
+            const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+            passwordInput.setAttribute('type', type);
+            togglePasswordIcon.textContent = type === 'password' ? 'visibility' : 'visibility_off';
+        });
+    });
+</script>
+</body></html>
